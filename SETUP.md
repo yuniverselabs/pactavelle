@@ -5,7 +5,7 @@
 1. Use Node.js 20.19 or newer (or a currently supported newer LTS release).
 2. Copy `.env.example` to `.env.local`. Never commit `.env.local`.
 3. Install dependencies with `npm install`.
-4. Start the site with `npm run dev`; local development uses <http://localhost:5445>.
+4. Start the site with `npm run dev`; local development uses <http://localhost:5446>.
 5. The public site and synthetic demo work without Firebase or Stripe credentials.
 
 ## Firebase owner authentication

@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 5445",
+    "dev": "next dev -p 5446",
     "build": "next build --webpack",
-    "start": "next start -p 5445",
+    "start": "next start -p 5446",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "node --import tsx --test tests/*.test.mjs tests/*.test.ts"

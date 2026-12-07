@@ -23,5 +23,5 @@ export function serverEnv() {
 }
 
 export function appUrl() {
-  return serverEnv().APP_URL ?? (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:5445');
+  return serverEnv().APP_URL ?? (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:5446');
 }

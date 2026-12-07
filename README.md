@@ -21,7 +21,7 @@ Providers, websites, tasks, outputs and demo credits are synthetic. There are no
 
 1. Copy `.env.example` to `.env.local` and configure only the owner Firebase values you need.
 2. Run `npm install`.
-3. Run `npm run dev` and open <http://localhost:5445>.
+3. Run `npm run dev` and open <http://localhost:5446>.
 4. Run `npm run lint`, `npm run typecheck`, `npm test` and `npm run build` before review.
 
 The public demo needs no credentials or persistence. Authentication requires the Firebase values described in [SETUP.md](SETUP.md).
