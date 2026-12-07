@@ -7,11 +7,11 @@
     "build": "next build --webpack",
     "start": "next start -p 5446",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "test": "node --import tsx --test tests/*.test.mjs tests/*.test.ts"
   },
   "dependencies": {
-    "firebase": "^12.6.0",
+    "firebase": "^12.19.0",
     "firebase-admin": "^13.6.0",
     "next": "^16.0.0",
     "react": "^19.2.0",

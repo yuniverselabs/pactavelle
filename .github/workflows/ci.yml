@@ -7,17 +7,25 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     env:
+      PACTAVELLE_DEMO_ENABLED: 'true'
+      QUALIFICATION_ENABLED: 'true'
+      SYNTHETIC_JOBS_ENABLED: 'true'
+      AGENT_API_ENABLED: 'false'
+      MCP_ENABLED: 'false'
+      PUBLIC_REGISTRATION_ENABLED: 'false'
+      EXTERNAL_PROVIDERS_ENABLED: 'false'
+      EXTERNAL_URLS_ENABLED: 'false'
+      UPLOADS_ENABLED: 'false'
       PURCHASING_ENABLED: 'false'
+      MARKETPLACE_ENABLED: 'false'
       GOOGLE_AUTH_ENABLED: 'true'
       OBSERVATORY_ENABLED: 'true'
-      DEMO_ENABLED: 'true'
-      REGISTRATION_ENABLED: 'false'
       STRIPE_MODE: test
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: '20.19.0'
           cache: npm
       - run: npm ci
       - run: npm run lint
