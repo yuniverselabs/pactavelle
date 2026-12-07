@@ -1,0 +1,5 @@
+@use '../styles/tokens' as *;
+.footer { margin-top:6rem; padding-block:3rem; color:$surface; background:$ink; border-top:4px solid $jade; }
+.footer > div { display:flex; justify-content:space-between; gap:2rem; flex-wrap:wrap; }
+.footer strong { font-family:Georgia,serif; font-size:1.35rem; } .footer p { margin:.35rem 0;color:#b8c8c4; } .footer small { color:#91a7a2; }
+.footer nav { display:flex; gap:1.25rem; flex-wrap:wrap; align-content:flex-start; font-size:.9rem; } .footer a { color:$surface; }

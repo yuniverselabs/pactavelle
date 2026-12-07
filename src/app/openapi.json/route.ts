@@ -1,0 +1,4 @@
+import { NextResponse } from 'next/server';
+export function GET() {
+  return NextResponse.json({ openapi: '3.1.0', info: { title: 'Pactavelle Read-only API', version: '0.1.0', description: 'Public metadata and schemas for a private prototype using synthetic providers. No transaction, MCP, payment, upload, or external-provider operations are implemented.' }, servers: [{ url: '/' }], paths: { '/api/health': { get: { summary: 'Sanitized application health', responses: { '200': { description: 'Sanitized status' } } } }, '/api/catalog': { get: { summary: 'Product and synthetic-service catalog', responses: { '200': { description: 'Read-only catalog' } } } }, '/api/qualification/schema': { get: { summary: 'Acceptance-contract and qualification schemas', responses: { '200': { description: 'Versioned schemas' }, '503': { description: 'Qualification disabled' } } } } } }, { headers: { 'Cache-Control': 'public, max-age=300' } });
+}

@@ -1,0 +1,10 @@
+@use '../styles/tokens' as *;
+.header { position:sticky; top:0; z-index:20; padding:.9rem 0; border-bottom:1px solid rgba($line,.8); background:rgba($surface,.94); backdrop-filter:blur(12px); }
+.header > div { display:flex; align-items:center; justify-content:space-between; gap:1.5rem; }
+.logo { display:flex; gap:.7rem; align-items:center; font-size:.72rem; font-weight:850; letter-spacing:.18em; text-decoration:none; white-space:nowrap; }
+.mark { display:grid; place-items:center; width:1.9rem; height:1.9rem; color:$ink; background:$jade; border:1px solid $ink; font-family:Georgia,serif; font-size:1rem; letter-spacing:0; }
+.header :global(nav) { display:flex; gap:1.15rem; align-items:center; font-size:.88rem; }
+.header :global(nav a) { text-decoration:none; color:$muted; } .header :global(nav a:hover) { color:$ink; }
+.account { border:1px solid $ink; padding:.42rem .8rem; color:$ink !important; font-weight:750; }
+@media (max-width:850px) { .header { position:static; } .header > div { align-items:flex-start; } .header :global(nav) { max-width:68%; overflow-x:auto; padding-bottom:.35rem; } }
+@media (max-width:560px) { .header > div { display:grid; grid-template-columns:minmax(0,1fr); } .header :global(nav) { min-width:0; max-width:100%; width:100%; } }

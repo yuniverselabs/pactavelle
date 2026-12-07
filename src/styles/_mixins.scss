@@ -1,0 +1,5 @@
+@use 'tokens' as *;
+@mixin container { width: min(100% - 2rem, 1120px); margin-inline: auto; }
+@mixin focus-ring { outline: 3px solid $jade; outline-offset: 3px; }
+@mixin visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@mixin reduce-motion { @media (prefers-reduced-motion: reduce) { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }

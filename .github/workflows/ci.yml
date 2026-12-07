@@ -1,0 +1,26 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      PURCHASING_ENABLED: 'false'
+      GOOGLE_AUTH_ENABLED: 'true'
+      OBSERVATORY_ENABLED: 'true'
+      DEMO_ENABLED: 'true'
+      REGISTRATION_ENABLED: 'false'
+      STRIPE_MODE: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build

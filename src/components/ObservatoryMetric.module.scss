@@ -1,0 +1,2 @@
+@use '../styles/tokens' as *;
+.metric{padding:1rem;background:$paper;border:1px solid $line;border-top:4px solid $line}.metric span{display:block;color:$muted;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em}.metric strong{display:block;margin-top:.5rem;font-size:1.05rem;overflow-wrap:anywhere}.good{border-top-color:$jade}.warn{border-top-color:#dc8a2f}

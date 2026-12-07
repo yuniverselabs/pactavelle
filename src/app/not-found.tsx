@@ -1,0 +1,1 @@
+import Link from 'next/link'; export default function NotFound(){return <main className="container page page-narrow"><span className="eyebrow">404 / Not found</span><h1>That page is not here.</h1><p className="page-intro">The address may have changed or the page may be part of a private area.</p><Link className="button button-solid" href="/">Return home</Link></main>;}

@@ -1,0 +1,1 @@
+import { Notice } from '@/components/Notice'; export default function Maintenance(){return <main className="container page page-narrow"><span className="eyebrow">Maintenance</span><h1>We’re making a careful update.</h1><Notice>Please try again soon. Public product information remains available.</Notice></main>;}
